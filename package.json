@@ -1,0 +1,22 @@
+{
+  "name": "event-booking-api",
+  "version": "1.0.0",
+  "description": "Event Registration & Booking System API with Stripe payment integration",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^11.7.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.1",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "stripe": "^17.4.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
